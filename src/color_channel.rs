@@ -3,7 +3,7 @@ mod channel_type;
 pub use channel_type::ColorChannelType;
 use file_stream::write::FileStreamWriter;
 
-use crate::{data, error::WriteError, image_compression::ImageCompression, rle};
+use crate::{error::WriteError, image_compression::ImageCompression, rle};
 
 /// A colour channel holds the data for one channel of
 /// colours for an image.

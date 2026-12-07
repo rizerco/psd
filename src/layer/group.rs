@@ -1,14 +1,10 @@
-use std::mem;
 
-use file_stream::write::FileStreamWriter;
 use graphics::Rect;
 
 use crate::color_channel::{ColorChannel, ColorChannelType};
-use crate::document;
 use crate::layer_container::LayerContainer;
 
 use super::Layer;
-use super::divider_type::DividerType;
 
 pub(crate) mod constants;
 

@@ -1,4 +1,3 @@
-use std::f32::NEG_INFINITY;
 use std::mem;
 use std::path::Path;
 
